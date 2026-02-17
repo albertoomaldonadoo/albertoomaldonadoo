@@ -1,6 +1,8 @@
-# 👋 ¡Hola! Soy Alberto Maldonado  
+# 👋 ¡Hola! Soy Alberto Maldonado
 
-<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZzRpaTZiNzB3cmRjY3J6ZXNsMGVwdmhiYmkyYXp0a2NvemZ0aThyNCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/NHvv0Bo3oGq1eTBDd1/giphy.gif" width="35px">
+<p align="center">
+  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZzRpaTZiNzB3cmRjY3J6ZXNsMGVwdmhiYmkyYXp0a2NvemZ0aThyNCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/NHvv0Bo3oGq1eTBDd1/giphy.gif" width="300px">
+</p>
 
 💻 Full Stack Developer en formación
 🏫 Centro de formación CPIFP Alan Turing
